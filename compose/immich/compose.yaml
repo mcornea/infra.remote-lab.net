@@ -8,6 +8,7 @@ services:
       - /mnt/nfs/immich/.env
     environment:
       DB_STORAGE_TYPE: "HDD"
+      IGNORE_DATABASE_FSTYPE: true
     networks:
       - immich_internal
     restart: always
